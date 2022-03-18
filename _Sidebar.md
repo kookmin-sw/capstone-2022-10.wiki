@@ -1,5 +1,5 @@
 ### 팀 소개
-* [OO팀]()
+* [OO팀](https://github.com/kookmin-sw/capstone-2022-10/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 
 ### 서비스 개요
 * [OO서비스]()
