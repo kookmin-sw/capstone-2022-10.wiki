@@ -1,4 +1,4 @@
-## 참여자 및 주요 역할
+# 참여자 및 주요 역할
  - 이원주
     - 
  - 강지수
@@ -7,7 +7,7 @@
      - 
  - 공통 역할
     - 
-## How to Start
+# How to Start
 ### yarn package 설치
 - yarn 설치 후 진행
 - package.json 패키지 설치 
