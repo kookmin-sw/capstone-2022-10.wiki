@@ -17,13 +17,8 @@ pip install numpy
 
 ## Data Modeling Server 구조
 ```
-...
 # 업데이트 필요
-├── public/
-│   ├── image/
-│   │   └──...
-│   ├── favicon.ico
-│   └── index.html
+...
 ├── src/
 │  ├── api/
 │  ├── component/
