@@ -1,1 +1,2 @@
-![main](https://user-images.githubusercontent.com/85275893/161088534-82db3f21-8ddd-460c-b900-286d7a5a60da.png)
+2022 Capstone Design 10 
+강지수/박준용/이원주/이세희
