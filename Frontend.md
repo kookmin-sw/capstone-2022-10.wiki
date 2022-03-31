@@ -1,24 +1,20 @@
-# 참여자 및 주요 역할
-- 이원주
+## 참여자 및 주요 역할
+ - 이원주
     - 
-- 강지수
+ - 강지수
      - 
-- 이세희
+ - 이세희
      - 
-- 공통 역할
+ - 공통 역할
     - 
-# How to Start
-
-## 초기 환경설정
+## How to Start
 ### yarn package 설치
 - yarn 설치 후 진행
 - package.json 패키지 설치 
 ```shell
 yarn install
 ```
-## 시작하는 법
-
-### 1. 로컬 환경
+### 로컬 환경 실행
 
 ```shell
 yarn start
