@@ -15,9 +15,10 @@ pip install numpy
 # 추후 업로드 예정
 ```
 
-## FE 구조
+## Data Modeling Server 구조
 ```
 ...
+# 업데이트 필요
 ├── public/
 │   ├── image/
 │   │   └──...
@@ -37,8 +38,4 @@ pip install numpy
 ...
 ```
 ### 1. `api`
-### 2. `componenet`
-### 3. `hook`
-### 4. `router`
-### 5. `page`
-### 6. `state`
+
