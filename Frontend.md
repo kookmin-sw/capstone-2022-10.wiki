@@ -1,4 +1,3 @@
-# 2022 Capstone10 Frontend
 # 참여자 및 주요 역할
 - 이원주
     - 
