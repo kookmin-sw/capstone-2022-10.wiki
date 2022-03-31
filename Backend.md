@@ -13,30 +13,36 @@
 # How to Start
 
 ### yarn package 설치
+- yarn 설치 후 진행
+- package.json 패키지 설치 
 ```shell
-// yarn 설치 후 진행
-// package.json 패키지 설치 
-
 yarn install
 ```
 ### API 테스트 환경 설정
+
+- vscode extensions [rest client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) 설치
+- `.rest` 파일 생성
+- [API 명세서](https://coal-bee-2c7.notion.site/API-0f1484a8eeb648d3b3b9cbc1fc5542b9) 참고하여 확인
 ```shell
-// vscode extensions `rest client` 설치
-// `.rest` 파일 생성
-// API 명세서 참고하여 확인
-
 ### 유저 정보 확인  
-GET http://localhost:4000/users/1 HTTP/1.1
+POST http://localhost:4000/users HTTP/1.1
+Content-Type: application/json
 
+{
+    "userId": 1,
+    ...
+}
 ```
 ### DB(MySQL) 연동 설정 방법
+- MySQL 설치 후 서버 연동 
+- `root`에 `.env` 환경변수 파일 생성 후 작성
+
 ```shell
-// .env 생성 후 작성
-DB_LOCAL_HOST = 0.0.0.0 //IP address
-DB_LOCAL_PORT = 3306 // Port number
-DB_LOCAL_USERNAME = root // Username
-DB_LOCAL_PASSWORD = 0000 // Password of DB
-DB_LOCAL_DATABASENAME = capstone // DB name
+DB_LOCAL_HOST = localhost # IP address
+DB_LOCAL_PORT = 3306 # Port number
+DB_LOCAL_USERNAME = root # Username
+DB_LOCAL_PASSWORD = 0000 # Password of DB
+DB_LOCAL_DATABASENAME = capstone # DB name
 ```
 
 ## 서버 실행
