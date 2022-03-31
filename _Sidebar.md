@@ -4,6 +4,9 @@
 ### 서비스 소개
 * [HowCook]()
 * [기술 스택](https://github.com/kookmin-sw/capstone-2022-10/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+* [Backend](https://github.com/kookmin-sw/capstone-2022-10/wiki/Backend)
+* [Frontend](https://github.com/kookmin-sw/capstone-2022-10/wiki/Frontend)
+* [Data Modeling Server](https://github.com/kookmin-sw/capstone-2022-10/wiki/Data-Modeling-Server)
 
 ### 회의록
 * [220304](https://github.com/kookmin-sw/capstone-2022-10/wiki/220304)
