@@ -10,7 +10,7 @@
 
 ### 로컬 환경 실행
 ```shell
-yarn satrt
+yarn start
 ```
 ## FE 구조
 ```
