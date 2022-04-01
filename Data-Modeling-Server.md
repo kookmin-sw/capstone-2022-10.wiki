@@ -8,7 +8,8 @@
     - 재료 이미지 라벨링
 
 - 이세희
-    - Firebase(or Django) 사용하여 인식 결과값 반환하는 서버구현
+    - Firebase Cloud Functions(or Django) 결과값 반환 서버구현
+    - Firebase Hosting
 
 - 공통 역할
     - 인공지능 모델 구현 방안 모색(이원주 팀원 포함)
