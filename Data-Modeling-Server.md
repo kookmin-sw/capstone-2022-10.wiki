@@ -32,5 +32,7 @@ pip install numpy
 │  └── index.tsx
 ...
 ```
-### 1. `api`
-
+### 1. 파일 설명 (백업)
+ - `classes.txt` : 분류 가능한 재료 목록
+ - `capstone_custom.h5` : python tensorflow 버전에서 돌릴 때, 모델의 정답지가 담겨있는 파일. 
+ - `model.json` : js에서 돌릴 때 필요한 정답지.
