@@ -2,6 +2,7 @@
 
 ### 10팀 소개
 * [팀 소개](https://github.com/kookmin-sw/capstone-2022-10/wiki/%ED%8C%80%EC%86%8C%EA%B0%9C)
+* [팀 그라운드 룰 및 로드맵](https://github.com/kookmin-sw/capstone-2022-10/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-%EB%B0%8F-%EB%A1%9C%EB%93%9C%EB%A7%B5)
 ### 서비스 소개
 * [HowCook]()
 * [기술 스택](https://github.com/kookmin-sw/capstone-2022-10/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
