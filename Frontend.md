@@ -14,9 +14,8 @@
     - (추후 업로드 예정)
 
 - 공통 역할
-    - Figma로 wireframe 작성(박준용, 이세희 팀원 포함)
-    - 
-    - 
+    - Backlog 적용하여 Figma로 wireframe 작성(박준용 팀원 포함)
+    - (추후 업로드 예정)
 
 # How to Start
 ### yarn package 설치
