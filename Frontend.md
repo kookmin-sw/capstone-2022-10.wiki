@@ -7,7 +7,9 @@
 ### yarn package 설치
 - yarn 설치 후 진행
 - package.json 패키지 설치 
-
+```shell
+yarn install
+```
 ### 로컬 환경 실행
 ```shell
 yarn start
