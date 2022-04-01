@@ -1,8 +1,17 @@
 # 참여자 및 주요 역할
 - 이원주
+    - Recoil 정보공유 및 적용
+    - (추후 업로드 예정)
+
 - 강지수
-- 이세희
+    - React Router 정보공유 및 적용
+    - (추후 업로드 예정)
+
 - 공통 역할
+    - Figma로 wireframe 작성(박준용, 이세희 팀원 포함)
+    - 
+    - 
+
 # How to Start
 ### yarn package 설치
 - yarn 설치 후 진행
