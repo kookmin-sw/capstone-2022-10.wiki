@@ -15,11 +15,15 @@
     - 인공지능 모델 구현 방안 모색(이원주 팀원 포함)
 
 # How to Start
+### 학습환경
+- Google Colab
+    - YOLO를 학습시키기 위해서는 Darknet을 사용해야하는데 설치 조건이 까다롭기 때문에 공통적인 환경을 사용함.
+    - Linux 환경 제공 및 GPU 연산이 가능하다는 장점이 있음.
 
 ### 필수 라이브러리 설치
 
 <details>
-<summary>  YOLO </summary>
+<summary>  YOLO 설치</summary>
 <div markdown="1"> 
 
 * YOLO테스트를 위한 필수 라이브러리 설치
@@ -34,7 +38,7 @@ pip install dlib
 </details>
 
 <details>
-<summary>Tensorflow </summary>
+<summary>Tensorflow 설치</summary>
 <div markdown="1"> 
 
 * Tensorflow를 위한 필수 라이브러리 설치
@@ -49,7 +53,7 @@ pip install numpy
 
 
 <details>
-<summary>OCR </summary>
+<summary>OCR 설치</summary>
 <div markdown="1"> 
 
 * OCR을 위한 필수 라이브러리 설치
