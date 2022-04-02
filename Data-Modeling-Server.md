@@ -19,6 +19,7 @@
 - Google Colab
     - YOLO를 학습시키기 위해서는 Darknet을 사용해야하는데 설치 조건이 까다롭기 때문에 공통적인 환경을 사용함.
     - Linux 환경 제공 및 GPU 연산이 가능하다는 장점이 있음.
+    - **주의점 : Colab 무료버전은 최대 런타임 시간은 12시간이므로 구글 드라이브를 통한 데이터 백업 필요**
 
 ### 필수 라이브러리 설치
 
@@ -27,7 +28,7 @@
 <div markdown="1"> 
 
 * YOLO테스트를 위한 필수 라이브러리 설치
-```python
+```shell
 pip install opencv-python
 pip install numpy as np
 pip install cmake
@@ -42,7 +43,7 @@ pip install dlib
 <div markdown="1"> 
 
 * Tensorflow를 위한 필수 라이브러리 설치
-```python
+```shell
 pip install opencv-python
 pip install tensorflow
 pip install numpy
@@ -58,9 +59,8 @@ pip install numpy
 
 * OCR을 위한 필수 라이브러리 설치
 
-```python
+```shell
 sudo apt install tesseract-ocr 
-
 pip install pytesseract
 ```
 
