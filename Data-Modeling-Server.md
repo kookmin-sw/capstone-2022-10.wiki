@@ -90,7 +90,7 @@ pip install pytesseract
 ...
 ```
 <details>
-<summary> YOLO </summary>>
+<summary> YOLO </summary>
 <div markdown="1"> 
 
 
@@ -210,7 +210,7 @@ print("===A frame took {:.3f} sec".format(process_time))
 
 
 <details>
-<summary> Tensorflow </summary>>
+<summary> Tensorflow </summary>
 <div markdown="1"> 
 
 ##### YOLO에서 학습한 Weight파일을 Google에서 제공하는 Tensorflow Keras 모델로 재학습하여 사용
@@ -309,7 +309,7 @@ detectAndDisplay()
 
 
 <details>
-<summary> OCR </summary>>
+<summary> OCR </summary>
 <div markdown="1"> 
 
 #### 영수증 인식을 광학문자인식 OCR 이용
