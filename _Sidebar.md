@@ -10,7 +10,7 @@
 ### 분야별 소개
 * [Frontend](https://github.com/kookmin-sw/capstone-2022-10/wiki/Frontend)
 * [Backend](https://github.com/kookmin-sw/capstone-2022-10/wiki/Backend)
-* [Data Modeling Server](https://github.com/kookmin-sw/capstone-2022-10/wiki/Data-Modeling-Server)
+* [Data Modeling](https://github.com/kookmin-sw/capstone-2022-10/wiki/Data-Modeling-Server)
 * [Dev Ops]()
 * [Co-Working]() 
 ### 회의록
