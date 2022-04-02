@@ -16,13 +16,52 @@
 
 # How to Start
 
-### 패키지 설치
-```shell
+### 필수 라이브러리 설치
+
+<details>
+<summary>  YOLO </summary>
+<div markdown="1"> 
+
+* YOLO테스트를 위한 필수 라이브러리 설치
+```python
+pip install opencv-python
+pip install numpy as np
+pip install cmake
+pip install dlib
+```
+
+</div>
+</details>
+
+<details>
+<summary>Tensorflow </summary>
+<div markdown="1"> 
+
+* Tensorflow를 위한 필수 라이브러리 설치
+```python
 pip install opencv-python
 pip install tensorflow
 pip install numpy
 ```
-### 로컬 환경 실행
+
+</div>
+</details>
+
+
+<details>
+<summary>OCR </summary>
+<div markdown="1"> 
+
+* OCR을 위한 필수 라이브러리 설치
+
+```python
+sudo apt install tesseract-ocr 
+
+pip install pytesseract
+```
+
+</div>
+</details>### 로컬 환경 실행
 ```shell
 # 추후 업로드 예정
 ```
