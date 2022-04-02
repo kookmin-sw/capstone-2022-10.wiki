@@ -77,6 +77,8 @@ pip install pytesseract
 ```
 </div>
 </details>
+
+
 ## Data Modeling Server 구조
 ```
 # 업데이트 필요
