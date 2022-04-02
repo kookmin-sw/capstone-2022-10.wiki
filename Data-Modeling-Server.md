@@ -61,7 +61,9 @@ pip install pytesseract
 ```
 
 </div>
-</details>### 로컬 환경 실행
+</details>
+
+### 로컬 환경 실행
 ```shell
 # 추후 업로드 예정
 ```
