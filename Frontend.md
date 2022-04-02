@@ -29,6 +29,8 @@ yarn install
 yarn start
 ```
 ## FE 구조
+##### [📎Code 보러가기](https://github.com/kookmin-sw/capstone-2022-10/tree/frontend)
+
 ```
 ...
 ├── public/
