@@ -82,23 +82,8 @@ pip install pytesseract
 </details>
 
 
-## Data Modeling Server 구조
-```
-# 업데이트 필요
-...
-├── src/
-│  ├── api/
-│  ├── component/
-│  │  ├──header/
-│  │  └──navigationBar/
-│  ├── hook/
-│  ├── router/
-│  ├── page/
-│  ├── state/
-│  ├── App.tsx
-│  └── index.tsx
-...
-```
+## Data Modeling 설명
+
 <details>
 <summary> YOLOv3 </summary>
 <div markdown="1"> 
