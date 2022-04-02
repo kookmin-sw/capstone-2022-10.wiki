@@ -215,13 +215,6 @@ print("===A frame took {:.3f} sec".format(process_time))
 
 ##### YOLO에서 학습한 Weight파일을 Google에서 제공하는 Tensorflow Keras 모델로 재학습하여 사용
 
-##### 필요 라이브러리 설치
-
-```python
-pip install opencv-python
-pip install tensorflow
-pip install numpy
-```
 ##### 다운로드 파일 설명
 
 * classes.txt : 재료 리스트가 들어있는 txt파일 
@@ -318,11 +311,6 @@ detectAndDisplay()
 ##### # 해당파일을 OCR 데이터 팩에 옮겨넣음
 * test.jpg : 영수증 인식을 위한 테스트 이미지 파일
 
-#### 필요 라이브러리 설치
-```python
-sudo apt install tesseract-ocr
-pip install pytesseract
-```
 ### 이미지를 읽고 opencv을 이용하여 전처리 
 * GRAY : 이미지를 Gray scale로 변환
 * GRAY_enlarge : Gray scale로 변환시킨 이미지에 크기를 2배로
