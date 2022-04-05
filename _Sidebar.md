@@ -12,7 +12,7 @@
 * [Frontend](https://github.com/kookmin-sw/capstone-2022-10/wiki/Frontend)
 * [Backend](https://github.com/kookmin-sw/capstone-2022-10/wiki/Backend)
 * [Data Modeling](https://github.com/kookmin-sw/capstone-2022-10/wiki/Data-Modeling)
-* [Dev Ops & Co-Working]()
+* [Dev Ops & Co-Working](https://github.com/kookmin-sw/capstone-2022-10/wiki/DevOps-&-Co-working)
 ### 회의록
 * [220304](https://github.com/kookmin-sw/capstone-2022-10/wiki/220304)
 * [220311](https://github.com/kookmin-sw/capstone-2022-10/wiki/220311)
