@@ -124,7 +124,7 @@ src
 ### 1. Contanier
 - `Controller`,`Service`,`Repository` 
 ### 2. Bean
-- 
+
 ## 그 외 정보
 - [DB 구조 보러가기](https://coal-bee-2c7.notion.site/DB-295b97c06f034e38a40c1c1876d8b2f3)
 
