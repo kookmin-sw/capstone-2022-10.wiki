@@ -26,7 +26,7 @@ yarn install
 ```
 ### 로컬 환경 실행
 ```shell
-yarn start
+yarn local
 ```
 ## FE 구조
 ##### [📎Code 보러가기](https://github.com/kookmin-sw/capstone-2022-10/tree/frontend)
@@ -51,16 +51,5 @@ yarn start
 │  └── index.tsx
 ...
 ```
-### 1. `api`
-### 2. `componenet`
-### 3. `hook`
-### 4. `router`
-### 5. `page`
-### 6. `state`
 
 ## 
-
-## Copyright
-- Icons
-    - 아이콘 저작권(해당하는 아이콘 사용 페이지에 표시)
-        -  [Link to icon8.com](https://icons8.com/icons/set/heart)
