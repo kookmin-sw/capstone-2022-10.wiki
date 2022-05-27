@@ -1,21 +1,17 @@
 # 참여자 및 주요 역할
 - 이원주
-    - Recoil 정보공유 및 적용
+    - Recoil 정보 공유 및 적용
     - Backend 서버 연결 및 fetch 설정
-    - (추후 업로드 예정)
 
 - 강지수
-    - React Router 정보공유 및 적용
+    - React Router 정보 공유 및 적용
     - 헤더 구현
-    - (추후 업로드 예정)
 
 - 이세희
-    - Styled-components 정보공유 및 적용
-    - (추후 업로드 예정)
+    - Styled-components 정보 공유 및 적용
 
 - 공통 역할
     - Backlog 적용하여 Figma로 wireframe 작성(박준용 팀원 포함)
-    - (추후 업로드 예정)
 
 # How to Start
 ### yarn package 설치
