@@ -68,14 +68,6 @@ pip install pytesseract
 </details>
 
 
-<details>
-<summary>로컬 환경 실행</summary>
-<div markdown="1"> 
-
-</div>
-</details>
-
-
 ## Data Modeling 설명
 
 <details>
