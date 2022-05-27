@@ -129,19 +129,3 @@ src
 - [DB 구조 보러가기](https://coal-bee-2c7.notion.site/DB-295b97c06f034e38a40c1c1876d8b2f3)
 
 - [API 명세서 보러가기](https://coal-bee-2c7.notion.site/API-0f1484a8eeb648d3b3b9cbc1fc5542b9)
-
-# 기능
-
-## 레시피 추천
-
-## 구독/북마크 
-
-## 회원가입/로그인
-
-### 1. 회원가입 구현
-
-- bcrypt 사용하여 비밀번호 암호화
-
-### 2. 로그인 구현
-
-- jsonwebtoken 이용하여 토큰 생성
